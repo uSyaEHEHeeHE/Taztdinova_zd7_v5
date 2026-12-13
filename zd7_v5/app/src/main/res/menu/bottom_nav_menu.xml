@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/homeFragment" android:title="Главная" />
+    <item android:id="@+id/routesFragment" android:title="Маршруты" />
+    <item android:id="@+id/busesFragment" android:title="Автобусы" />
+    <item android:id="@+id/driversFragment" android:title="Водители" />
+</menu>

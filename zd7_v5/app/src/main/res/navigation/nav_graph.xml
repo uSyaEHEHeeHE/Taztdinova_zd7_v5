@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.zd7_v5.LoginFragment"
+        android:label="Авторизация">
+        <action
+            android:id="@+id/action_login_to_home"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.zd7_v5.HomeFragment"
+        android:label="Автопарк" />
+
+    <fragment
+        android:id="@+id/routesFragment"
+        android:name="com.example.zd7_v5.RoutesFragment"
+        android:label="Маршруты" />
+
+    <fragment
+        android:id="@+id/busesFragment"
+        android:name="com.example.zd7_v5.BusesFragment"
+        android:label="Автобусы" />
+
+    <fragment
+        android:id="@+id/driversFragment"
+        android:name="com.example.zd7_v5.DriversFragment"
+        android:label="Водители" />
+
+</navigation>

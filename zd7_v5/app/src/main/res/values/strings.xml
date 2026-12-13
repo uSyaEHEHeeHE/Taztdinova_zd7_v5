@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Автопарк</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_routes">Маршруты</string>
+    <string name="nav_buses">Автобусы</string>
+    <string name="nav_drivers">Водители</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="role_dispatcher">Диспетчер</string>
+    <string name="role_driver">Водитель</string>
+    <string name="role_passenger">Пассажир</string>
+</resources>
